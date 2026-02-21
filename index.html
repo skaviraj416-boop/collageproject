@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my collage </title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css" integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
+
+  <style>
+    *{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*background image*/
+.header{
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(background2.png);
+    background-position: center;
+    background-size: cover;
+    position:relative ;
+
+}
+
+nav{
+   display: flex;
+   padding: 2% 6%;
+   justify-content: space-between;
+   align-items: center;
+}
+
+nav img{
+    width: 150px;
+
+}
+
+.nav-links{
+    flex: 1;
+    text-align: right;
+}
+
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+     position: relative;
+}
+
+.nav-links ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.nav-links ul li::after{
+           content: '';
+           width: 0%;
+           height: 2px;
+           background: #f44336;
+           display: block;
+           margin: auto;
+           transition: 0.5s;
+}
+
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+
+.text-box{
+    width: 90%;
+    color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+
+}
+
+.text-box h1{
+        font-size: 62px;
+}
+
+.text-box p{
+    margin: 10px 0 40px;
+    font-size: 14px;
+    color: #fff;
+}
+
+.hero-btn{
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 12px 34px;
+     font-size: 13px;
+     background: transparent;
+     position: relative;
+     cursor: pointer;
+}
+
+.hero-btn:hover{
+    border: 1px solid #f44336;
+    transition: 1s;
+}
+nav .fa{
+    display:none ;
+}
+
+
+
+@media(max-width:700px){
+    .text-box h1{
+        font: size 20px;
+
+    }
+    .nav-links ul li{
+        display:block;
+    }
+    .nav-links{
+        position:absolute;
+        background:#f44336;
+        height:100vh;
+        width:200px;
+        top:0;
+        right:-200;
+        text-align:left;
+        z-index: 2;
+        transition: 1s;
+    }
+    nav .fa{
+        display:block;
+        color:#fff;
+        margin:10px;
+        font-size:22px;
+        cursor:pointer;
+    }
+    .nav-links ul{
+        padding:30px;
+    }
+}
+
+/*---------course-----------*/
+
+.course{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+}
+
+h1{
+    font-size: 36px;
+    font-weight: 600;
+
+}
+
+p{
+    color: #777;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 22px;
+    padding: 10px;
+}
+
+.row{
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.course-col{
+    flex-basis: 31%;
+    background: #fff3f3;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    transition: 0,5s;
+}
+
+h3{
+    text-align: center;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.course-col:hover{
+    box-shadow: 0 0 20px 0px rgba(0,0,0,0.2);
+}
+
+@media(max-width: 700px){
+    .row{
+        flex-direction: column;
+    }
+}
+
+.campus{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.campus-col{
+         flex-basis: 32%;
+         border-radius: 10px;
+         margin-bottom: 30px;
+         position: relative;
+         overflow: hidden;
+}
+
+.campus-col img{
+    width: 100%;
+
+}
+
+.layer{
+    background: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: 0.5s;
+}
+
+.layer:hover{
+    background: rgba(226,0,0,0.7);
+}
+
+.layer h3{
+    width: 100%;
+    font-weight: 500;
+     color: aqua;
+     font-size: 26px;
+     bottom: 0;
+     left: 5%;
+     transform: translateX(-50);
+     position: absolute;
+     transition: 0.5s;
+}
+
+.layer:hover h3{
+      bottom: 49%;
+      opacity: 1;
+}
+
+.facilities{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+}
+
+
+.facilities-col{
+    flex-basis: 31%;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    text-align: center;
+}
+
+.facilities-col img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.facilities-col p{
+    padding: 0;
+}
+
+.facilities-col h3{
+    margin-top: 16px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.testimonials{
+    width: 80%;
+    margin: auto;
+    padding-top: 100px;
+    text-align: center;
+}
+
+.testimonial-col{
+    flex-basis: 44%;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    text-align: left;
+    background: #f44336;
+    padding: 25px;
+    cursor: pointer;
+    display: flex;
+    transition: 0.3s ease;
+}
+
+.testimonial-col img{
+    height: 40px;
+    margin-right: 5px;
+    margin-left: 30px;
+    border-radius: 50%;
+    transition: 0.3s ease;
+}
+
+.testimonial-col p{
+    padding: 0;
+
+}
+
+.testimonial-col h3{
+    margin-top: 15px;
+}
+
+.testimonial-col .fa{
+    color: #f44336;
+}
+
+@media(max-width: 700px){
+    .testimonial-col img{
+        margin-left: 0px;
+        margin-right: 15px;
+    }
+}
+
+.cta{
+    margin: 100px auto;
+    width: 80%;
+    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(libiri5.avif);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.cta h1{
+    color: #fff;
+    margin-bottom: 40px;
+    padding: 0;
+
+}
+
+@media(max-width: 700px){
+    .cta h1{
+        font-size: 24px;
+    }
+}
+
+.footer{
+    width: 100%;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.footer h4{
+    margin-bottom: 25px;
+    margin-top: 20px;
+    font-size: 600;
+}
+
+
+</style>
+
+
+
+
+</head>
+<body>
+    <section class="header">
+       <nav>
+        <a href="index.html"><img src="collagelogo.png" alt=""></a>
+      <div class="nav-links" id="navlLincks">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+         <ul>
+
+
+            <li><a href="">HOME</a></li>
+             <li><a href="">ABOUT</a></li>
+              <li><a href="">COURSE</a></li>
+               <li><a href="">BLOG</a></li>
+                <li><a href="">CONTACT</a></li>
+         </ul>
+      </div>
+      <i class="fa fa-bars" aria-hidden="true"></i>
+    </nav>
+<div class="text-box">
+     <h1>State's biggest Collage</h1>
+     <p> <b>Mahendra Engineering College</b>
+, established in 1995 in Namakkal district, Tamil Nadu, is a premier autonomous, ISO-certified institution founded by Shri. M.G. <Bharathkumar class="br"></Bharathkumar> It offers diverse UG and PG engineering courses, focusing on rural education, technical excellence, and industry-ready skills, fostering innovation and employability. </p>
+     <a href="" class="hero-btn">Vist Us To Know More</a>
+</div>
+</section>
+
+<section class="course">
+    <h1>Courses We Offer</h1>
+    <p>Mahendra Engineering College offers UG/PG engineering (BE/ME), MBA, and MCA programs, specializing in
+Civil, CSE, ECE, EEE, Mechanical, Aero, Agri, Biotech, and AI. </p>
+
+<div class="row">
+    <div class="course-col">
+           <h3>Intermediate</h3>
+           <p>Mahendra Engineering College
+, located in Namakkal, Tamil Nadu, is an autonomous institution established in 1995, affiliated with Anna University. It offers 17 UG and 9 PG programs, focusing on engineering, technology, and management. Known for its 250-acre campus, modern facilities, and strong placement training, it caters to technical education needs. </p>
+    </div>
+ <div class="course-col">
+           <h3>Degree</h3>
+           <p>Mahendra Engineering College
+, established in 1995 in Tamil Nadu, is an autonomous institution affiliated with Anna University. It offers various UG (B.E./B.Tech) and PG (M.E./M.Tech/MBA/MCA) degrees, focusing on disciplines like Mechanical, Civil, CSE, ECE, EEE, and Mechatronics. The college is NAAC accredited and provides extensive industry-aligned technical education.</p>
+    </div>
+     <div class="course-col">
+           <h3>Post Gduation</h3>
+           <p>Mahendra Engineering College
+, an Autonomous institution, offers diverse PG programs including M.E. (CAD, Communication Systems, Structural, Control, Manufacturing), MBA, and MCA. With a focus on research, industry-aligned curriculum, and strong placements, the college provides comprehensive training, featuring experienced faculty, modern labs, and a 96% placement record intop firms.</p>
+    </div>
+</div>
+</section>
+
+<section class="campus">
+   <h1>Our global Campus</h1>
+   <p>Sprawling 130-acre, eco-friendly campus at Mahendhirapuri offering modern, top-tier technical education.</p>
+  <div class="row">
+
+  <div class="campus-col">
+   <img src="Mahendra-College-of-Engineering-Salem.jpg" alt="">
+   <div class="layer">
+         <h3>SALEM</h3>
+   </div>
+   </div>
+   <div class="campus-col">
+   <img src="collage2.gif " alt="">
+   <div class="layer">
+         <h3>NAMAKKAL</h3>
+   </div>
+   </div>
+   <div class="campus-col">
+   <img src="mahendra-engineering-college-228.jpg" alt="">
+   <div class="layer">
+         <h3>NAMAKKAL MALASAMUTIRAM</h3>
+   </div>
+   </div>
+</div>
+</section>
+
+
+
+<section class="facilities">
+         <h1>Our Facilities</h1>
+         <p>Mahendra Engineering College, Salem
+, offers extensive facilities including modern laboratories, a vast library, separate hostels, sports complexes, cafeteria, Wi-Fi, 24/7 medical services, and transport.</p>
+
+<div class="row">
+    <div class="facilities-col">
+          <img src="libiri5.avif" alt="">
+          <h3>World Class library</h3>
+          <p>The Mahendra Engineering College has established the Central Library in 1995. The Central Library moved to its new building in February, 2012. The Mahendra ...
+.</p>
+    </div>
+ <div class="facilities-col">
+          <img src="indoorgame.jpg" alt="">
+          <h3>Largest Play Ground</h3>
+          <p>Mahendra Engineering College, Salem
+, offers extensive sports facilities, featuring a 2.2 lakh sq. ft. ground with cricket fields, football, basketball, and volleyball courts. It fosters, </p>
+    </div>
+     <div class="facilities-col">
+          <img src="canteen-facility.jpg" alt="">
+          <h3>Tasty and Healthy Food</h3>
+          <p>Mahendra Engineering College in Salem
+provides a spacious, hygienic, and affordable self-help canteen serving vegetarian/non-vegetarian food, snacks, and bakery products from 7:30 AM to 8:00 PM.
+. </p>
+    </div>
+</div>
+
+
+</section>
+
+
+
+
+
+
+     <section class="cta">
+        `<h1>Enroll FOr Our Various Courses Anywhere From The World</h1>
+        <a href="" class="hero-btn">CONTACT US</a>
+     </section>
+
+      <sectio class="footer">
+            <h4>About Us</h4>
+            <p>Mahendra Engineering College (est. 1995) is a premier autonomous, ISO-certified institution in Tamil Nadu, offering diverse UG/PG engineering programs. Focused on rural education, it provides state-of-the-art infrastructure, experienced faculty, and industry-aligned training to foster technical skills and entrepreneurship for global competitiveness.</p>
+      </section>
+
+
+
+
+<script>
+    function ShowMenu(){
+        navlLincks.style.right="0";
+    }
+    function hideMenu(){
+        navlLincks.style.right="-200px";
+    }
+</script>
+
+
+</body>
+</html>
